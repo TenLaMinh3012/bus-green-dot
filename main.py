@@ -2,9 +2,9 @@
 
 from pathlib import Path
 
-# First draft blamed the timetable in general, which any train could say.
-# The depot's little green dot is the bus-specific pressure: it is the
-# report card the bus is protecting when it chooses not to stop.
+# Blaming the timetable in general was cut: any train could say that.
+# The depot's little green dot is the pressure only this bus feels,
+# the report card it protects by sailing past the stop.
 CONFESSION = "I saw you waving, I was three minutes late"
 EXCUSE = (
     "so I chose the timetable over you, because my depot manager "
